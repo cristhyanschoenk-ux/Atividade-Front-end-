@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<link rel="stylesheet" type="text/css" href="estilo_café.css">
+<meta charset="utf-8">
+<title>CAFÉ DO BAIXO</title>
+<style>
+  /* Fonte mais bonita (mantida) */
+  body {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    background-color: rgb(116, 68, 7);
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Palatino', 'Georgia', serif;
+    font-weight: normal;
+  }
+  .titulo {
+    font-size: 2.5em;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    text-align: center;
+  }
+
+  /* Container das imagens – grid 2x2, agora sem efeitos 3D */
+  .galeria {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 25px 40px;
+    margin: 20px 0;
+  }
+
+  .galeria img {
+    width: 195px;
+    height: 170px;
+    border: 3px solid #fff; /* borda simples, sem profundidade */
+    border-radius: 20px;    /* mantive as bordas arredondadas (não é 3D) */
+    /* removidos: box-shadow, transform, transition e :hover */
+  }
+
+  /* Textos com a mesma aparência de antes */
+  h1, h2, p {
+    text-align: left;
+    color: #f0e6d3;
+  }
+  h1 { font-size: 2em; }
+  h2 { font-size: 1.5em; }
+</style>
+</head>
+<body>
+<h1 class="titulo">CAFÉ DO BAIXO</h1>
+
+<!-- Imagens organizadas em grade, mas completamente estáticas e planas -->
+<div class="galeria">
+  <img src="cafe.jpg" width="195" height="170" border="3">
+  <img src="cafe3.jpg" width="195" height="170" border="3">
+  <img src="cafe2.jpg" width="195" height="170" border="3">
+  <img src="cafe4.jpg" width="195" height="170" border="3">
+</div>
+
+<h1>Bebidas do Café do Baixo</h1>
+<h2>Café padrão, R$6,00</h2>
+<p>Uma mistura suave e delicada de Cafés do México, Bolívia e Guatemala.</p>
+<h2>Café Puro, R$7,50</h2>
+<p>Expresso</p>
+<h2>Capuccino sem Leite, R$8,50</h2>
+<p>Uma mistura de expresso e creme.</p>
+<h2>Pacote de Café 3 corações, R$9,00</h2>
+
+</body>
+</html>
